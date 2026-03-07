@@ -8,4 +8,8 @@ export default defineConfig({
             refresh: true,
         }),
     ],
+    // Tambahkan ini jika Netlify kesulitan menemukan manifest
+    build: {
+        outDir: 'dist', 
+    }
 });
